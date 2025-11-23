@@ -1,0 +1,8 @@
+{
+  "name": "Mundo Psicomotor y Emocional",
+  "description": "Una plataforma educativa interactiva para el reconocimiento de emociones, juegos psicomotores y regulación emocional.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
